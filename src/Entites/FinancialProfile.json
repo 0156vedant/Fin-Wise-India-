@@ -1,0 +1,157 @@
+{
+  "name": "FinancialProfile",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "age": {
+      "type": "number"
+    },
+    "city": {
+      "type": "string"
+    },
+    "employment_type": {
+      "type": "string"
+    },
+    "dependents": {
+      "type": "number"
+    },
+    "income_monthly": {
+      "type": "number"
+    },
+    "income_annual_bonus": {
+      "type": "number"
+    },
+    "expenses_monthly": {
+      "type": "number"
+    },
+    "expenses_breakdown": {
+      "type": "object",
+      "properties": {
+        "rent": {
+          "type": "string"
+        },
+        "utilities": {
+          "type": "string"
+        },
+        "food": {
+          "type": "string"
+        },
+        "transport": {
+          "type": "string"
+        },
+        "entertainment": {
+          "type": "string"
+        },
+        "others": {
+          "type": "string"
+        }
+      }
+    },
+    "savings_liquid": {
+      "type": "number"
+    },
+    "savings_fd": {
+      "type": "number"
+    },
+    "savings_ppf": {
+      "type": "number"
+    },
+    "existing_investments_equity": {
+      "type": "number"
+    },
+    "existing_investments_mf": {
+      "type": "number"
+    },
+    "existing_investments_gold": {
+      "type": "number"
+    },
+    "debts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "rate": {
+            "type": "number"
+          },
+          "emi": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "target": {
+            "type": "number"
+          },
+          "years": {
+            "type": "number"
+          },
+          "priority": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "insurance_life_cover": {
+      "type": "number"
+    },
+    "insurance_health_cover": {
+      "type": "number"
+    },
+    "insurance_term_premium": {
+      "type": "number"
+    },
+    "insurance_health_premium": {
+      "type": "number"
+    },
+    "tax_regime": {
+      "type": "string"
+    },
+    "risk_tolerance": {
+      "type": "number"
+    },
+    "investment_preference": {
+      "type": "string"
+    },
+    "skip_emergency_fund": {
+      "type": "boolean"
+    },
+    "phone_number": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "last_review_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "behavioral_notes": {
+      "type": "string"
+    },
+    "financial_goals_detail": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "age",
+    "income_monthly",
+    "expenses_monthly"
+  ]
+}

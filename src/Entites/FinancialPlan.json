@@ -1,0 +1,104 @@
+{
+  "name": "FinancialPlan",
+  "type": "object",
+  "properties": {
+    "profile_id": {
+      "type": "string",
+      "description": "Reference to FinancialProfile"
+    },
+    "financial_health_score": {
+      "type": "number",
+      "description": "Overall financial health score 0-100"
+    },
+    "monthly_surplus": {
+      "type": "number",
+      "description": "Monthly surplus amount"
+    },
+    "emergency_fund_current": {
+      "type": "number"
+    },
+    "emergency_fund_target": {
+      "type": "number"
+    },
+    "emergency_fund_status": {
+      "type": "boolean"
+    },
+    "action_plan": {
+      "type": "array",
+      "description": "Prioritized action items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "priority": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "details": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pending",
+              "in_progress",
+              "completed"
+            ]
+          },
+          "timeline": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "portfolio_allocation": {
+      "type": "object",
+      "properties": {
+        "equity": {
+          "type": "number"
+        },
+        "debt": {
+          "type": "number"
+        },
+        "gold": {
+          "type": "number"
+        }
+      }
+    },
+    "investment_recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fund_name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "past_returns_1yr": {
+            "type": "number"
+          },
+          "past_returns_3yr": {
+            "type": "number"
+          },
+          "past_returns_5yr": {
+            "type": "number"
+          },
+          "risk_level": {
+            "type": "string"
+          },
+          "recommended_sip": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "next_review_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": []
+}
